@@ -1,0 +1,14 @@
+# Only the custom theme, plugin and tools are tracked.
+# WordPress itself, uploads and anything with a password stay out.
+/*
+!/.gitignore
+!/README.md
+!/tools/
+!/wp-content/
+/wp-content/*
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/ledger-directory/
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/abuja-ledger/
